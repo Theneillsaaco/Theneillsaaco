@@ -31,8 +31,29 @@ I am a Prospective Aerospace Engineering Student with a strong passion for softw
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Theneillsaaco&show_icons=true&theme=tokyonight" height="150" alt="GitHub Stats"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theneillsaaco&layout=compact&theme=tokyonight" height="150" alt="Top Languages"/>
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=Theneillsaaco&show_icons=true&theme=tokyonight&hide_border=true"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=Theneillsaaco&show_icons=true&theme=light_github&hide_border=true"
+      height="155"
+      alt="GitHub Stats"
+    />
+  </picture>
+
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Theneillsaaco&layout=compact&theme=tokyonight&hide_border=true"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Theneillsaaco&layout=compact&theme=light_github&hide_border=true"
+      height="155"
+      alt="Top Languages"
+    />
+  </picture>
 </p>
 
 ---
